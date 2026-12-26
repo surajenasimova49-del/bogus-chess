@@ -1,0 +1,1 @@
+web: BOGUS_CHESS_HOST=0.0.0.0 BOGUS_CHESS_PORT=${PORT:-8080} python server.py
