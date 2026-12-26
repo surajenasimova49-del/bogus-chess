@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bogus Chess — Professional Shaxmat Platformasi</title>
+  <meta name="description" content="Bogus Chess — zamonaviy va professional o‘zbek tilidagi shaxmat platformasi. Kompyuter, do‘stlar, onlayn o‘yin, mashqlar va turnirlar." />
+  <link rel="icon" type="image/jpeg" href="./assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="bc-header">
+    <div class="bc-header-inner">
+      <div class="bc-brand" id="bc-brand-home" title="Bosh sahifa">
+        <!-- Rasmiy Bogus Chess logotipi -->
+        <img src="./assets/logo.jpg" alt="Bogus Chess logotipi" class="bc-brand-logo" />
+        <div class="bc-brand-text">
+          <div class="bc-brand-name">BOGUS <span>CHESS</span></div>
+          <div class="bc-brand-sub">Shaxmat Platformasi</div>
+        </div>
+      </div>
+
+      <nav class="bc-nav" id="bc-nav">
+        <button class="bc-nav-btn active" data-view="home">Bosh sahifa</button>
+        <button class="bc-nav-btn" data-view="play">O‘ynash</button>
+        <button class="bc-nav-btn" data-view="online">Onlayn</button>
+        <button class="bc-nav-btn" data-view="puzzles">Mashqlar</button>
+        <button class="bc-nav-btn" data-view="tournaments">Turnirlar</button>
+        <button class="bc-nav-btn" data-view="leaderboard">Reytinglar</button>
+        <button class="bc-nav-btn" data-view="profile">Profil</button>
+      </nav>
+
+      <div class="bc-header-actions">
+        <button class="bc-icon-btn" id="bc-sound-toggle" title="Ovozni yoqish/o‘chirish" aria-label="Ovoz">🔊</button>
+        <div id="bc-header-user"></div>
+        <button class="bc-icon-btn bc-mobile-toggle" id="bc-mobile-menu" aria-label="Menyu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="bc-main" id="bc-main"></main>
+
+  <footer class="bc-footer">
+    <div>© 2026 <strong style="color:#D4AF37;">BOGUS CHESS</strong> — Professional Shaxmat Platformasi. Barcha huquqlar himoyalangan.</div>
+  </footer>
+
+  <canvas id="bc-confetti"></canvas>
+  <div class="bc-toasts" id="bc-toasts"></div>
+  <div id="bc-modal-root"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
